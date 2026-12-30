@@ -1,0 +1,3 @@
+Build (Rust 1.97, target x86_64-pc-windows-gnu, mingw-w64):
+  1. put xray.exe.gz (gzip of xray.exe) and xray.size (its size in bytes) in assets/
+  2. cargo build --release --target x86_64-pc-windows-gnu
